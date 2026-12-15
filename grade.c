@@ -2,18 +2,23 @@
 
 char Grades[] = "ABCDF";
 int grade(int n){
-    if (n>=90){
-        return 0;
-    }else if (n>=80){
-        return 1;
-    }else if (n>=70){
-        return 2;
-    }else if (n>=60){
-        return 3;
-    }else{
-        return 4;
+    switch(n/10){ 
+        case 10:
+        case 9:
+            return 0;
+        break;
+        case 8:
+            return 1;
+        break;
+        case 7:
+            return 2;
+        break;
+        case 6:
+            return 3;
+        break;
+        default:
+            return 4;
     }
-
 }
 
 int main(){
